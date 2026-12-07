@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gujjeti Tejaswini — Software Developer portfolio. React, JavaScript, Python, Django REST Framework and PostgreSQL." />
+  <meta name="theme-color" content="#f7f5ff" />
+  <title>Gujjeti Tejaswini | Software Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">GT<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#resume">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero wrap section">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO FULL-TIME OPPORTUNITIES</p>
+        <p class="hello">Hello, I'm</p>
+        <h1>Gujjeti <span>Tejaswini</span></h1>
+        <h2>Software Developer <span class="muted">|</span> Full-Stack Enthusiast</h2>
+        <p class="intro">B.Tech graduate passionate about building responsive web applications and practical software solutions with React.js, JavaScript, Python, Django REST Framework and PostgreSQL.</p>
+        <div class="hero-actions" id="resume">
+          <a class="btn primary" id="viewResume" href="assets/Tejaswini_Gujjeti_Resume.pdf" target="_blank" rel="noopener">View Resume ↗</a>
+          <a class="btn secondary" href="assets/Tejaswini_Gujjeti_Resume.pdf" download>Download Resume ↓</a>
+        </div>
+        <div class="quick-links">
+          <a data-link="github" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+          <a data-link="linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a data-link="leetcode" href="#" target="_blank" rel="noopener">LeetCode ↗</a>
+          <span>Hyderabad, India</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-frame">
+          <div class="portrait-placeholder" id="portraitPlaceholder">
+            <span>GT</span><small>YOUR PHOTO</small>
+          </div>
+          <img id="profilePhoto" src="assets/profile.webp" alt="Professional portrait of Gujjeti Tejaswini" />
+        </div>
+        <div class="float-card card-code"><span>⌘</span><div><b>Build</b><small>with purpose</small></div></div>
+        <div class="float-card card-stack"><b>React · Python</b><small>Creating & learning</small></div>
+      </div>
+    </section>
+
+    <section id="about" class="section soft-bg">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span>Me</span></h2><p>A little about my journey, education and experience.</p></div>
+        <div class="about-grid">
+          <article class="about-card">
+            <h3>My introduction</h3>
+            <p>I am a Computer Science and Engineering graduate with an IoT specialization from Malla Reddy Engineering College for Women. I enjoy turning ideas into clean, useful web experiences and strengthening my skills through hands-on projects.</p>
+            <p>During my Infosys Springboard internship, I worked on responsive React.js interfaces for a team collaboration platform. I am currently seeking a full-time entry-level software development role where I can contribute and keep growing.</p>
+            <div class="mini-facts"><span>🎓 B.Tech · 2022–2026</span><span>💻 Web development</span><span>📍 Hyderabad, India</span></div>
+          </article>
+          <article class="about-card">
+            <h3>Education journey</h3>
+            <div class="timeline">
+              <div class="timeline-item"><span class="timeline-dot"></span><small>2022 — 2026</small><h4>Malla Reddy Engineering College for Women</h4><p>B.Tech — CSE (IoT)</p><b>CGPA: 9.20</b></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><small>2020 — 2022</small><h4>SR Junior College</h4><p>Higher Secondary Education</p><b>97.3%</b></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><small>2019 — 2020</small><h4>Sri Vidya Sai High School</h4><p>Secondary School Education</p><b>GPA: 10</b></div>
+            </div>
+          </article>
+        </div>
+        <article class="internship-strip"><div class="company-mark">i</div><div><small>INTERNSHIP · FEB 2025 — APR 2025</small><h3>Web Development Intern — Infosys Springboard</h3><p>Contributed to TeamSync, a team collaboration platform; designed UI/UX prototypes in Figma and translated them into responsive React.js interfaces.</p></div></article>
+      </div>
+    </section>
+
+    <section id="skills" class="section wrap">
+      <div class="section-heading"><p class="eyebrow">WHAT I WORK WITH</p><h2>Skills & <span>Tools</span></h2><p>Technologies and tools used across my learning and projects.</p></div>
+      <div class="skills-grid">
+        <article class="skill-panel"><h3>Technical skills</h3><div class="skill-list">
+          <div class="skill"><span class="skill-icon js">JS</span><span>JavaScript</span></div>
+          <div class="skill"><span class="skill-icon py">Py</span><span>Python</span></div>
+          <div class="skill"><span class="skill-icon java">☕</span><span>Java</span></div>
+          <div class="skill"><span class="skill-icon react">⚛</span><span>React.js</span></div>
+          <div class="skill"><span class="skill-icon html">5</span><span>HTML5</span></div>
+          <div class="skill"><span class="skill-icon css">3</span><span>CSS3</span></div>
+          <div class="skill"><span class="skill-icon dj">D</span><span>Django REST Framework</span></div>
+          <div class="skill"><span class="skill-icon db">▤</span><span>PostgreSQL</span></div>
+          <div class="skill"><span class="skill-icon db">▤</span><span>MySQL</span></div>
+          <div class="skill"><span class="skill-icon api">↔</span><span>REST APIs</span></div>
+          <div class="skill"><span class="skill-icon algo">⌘</span><span>DSA & OOP</span></div>
+        </div></article>
+        <article class="skill-panel"><h3>Tools & workflow</h3><div class="skill-list">
+          <div class="skill"><span class="skill-icon git">⌘</span><span>Git</span></div>
+          <div class="skill"><span class="skill-icon github">◉</span><span>GitHub</span></div>
+          <div class="skill"><span class="skill-icon vscode">⌁</span><span>VS Code</span></div>
+          <div class="skill"><span class="skill-icon figma">F</span><span>Figma</span></div>
+          <div class="skill"><span class="skill-icon local">▣</span><span>LocalStorage</span></div>
+          <div class="skill"><span class="skill-icon local">▣</span><span>IndexedDB</span></div>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section soft-bg">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Featured <span>Projects</span></h2><p>Practical applications built to solve real problems and strengthen my development skills.</p></div>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card"><div class="project-cover tailor"><span>TD</span><small>STITCHING STUDIO</small></div><div class="project-content"><div class="project-top"><h3>TailorDesk</h3><span class="project-type">Full Stack</span></div><p>A tailoring business management system to organize customers, stitching orders, measurements and payment records, with secure user-specific access.</p><div class="tags"><span>React.js</span><span>Python</span><span>DRF</span><span>PostgreSQL</span></div><div class="project-actions"><a class="btn small primary" data-project="tailordeskGithub" href="#" target="_blank" rel="noopener">GitHub ↗</a><a class="btn small secondary" data-project="tailordeskLive" href="#" target="_blank" rel="noopener">Live Demo ↗</a></div></div></article>
+          <article class="project-card"><div class="project-cover tracker"><span>✓</span><small>JOBTRACK</small></div><div class="project-content"><div class="project-top"><h3>Job Application Tracker</h3><span class="project-type">Frontend</span></div><p>A React application to manage job applications across Applied, Assessment, Interview, Offer and Rejected stages with search, filters and sorting.</p><div class="tags"><span>React.js</span><span>JavaScript</span><span>LocalStorage</span><span>IndexedDB</span></div><div class="project-actions"><a class="btn small primary" data-project="trackerGithub" href="#" target="_blank" rel="noopener">GitHub ↗</a><a class="btn small secondary" data-project="trackerLive" href="#" target="_blank" rel="noopener">Live Demo ↗</a></div></div></article>
+          <article class="project-card"><div class="project-cover movies"><span>▶</span><small>MOVIE DISCOVERY</small></div><div class="project-content"><div class="project-top"><h3>Movie Database App</h3><span class="project-type">Frontend</span></div><p>A movie discovery interface with popular, top-rated and upcoming titles, movie details and search results using a public movie data API.</p><div class="tags"><span>React.js</span><span>JavaScript</span><span>React Router</span><span>TMDB API</span></div><div class="project-actions"><a class="btn small primary" data-project="moviesGithub" href="#" target="_blank" rel="noopener">GitHub ↗</a><a class="btn small secondary" data-project="moviesLive" href="#" target="_blank" rel="noopener">Live Demo ↗</a></div></div></article>
+          <article class="project-card extra-project" hidden><div class="project-cover teamsync"><span>TS</span><small>TEAM COLLABORATION</small></div><div class="project-content"><div class="project-top"><h3>TeamSync</h3><span class="project-type">Internship</span></div><p>A team collaboration platform built during the Infosys Springboard internship, supporting interaction between team members, admins and mentors.</p><div class="tags"><span>React.js</span><span>Figma</span><span>Git</span><span>GitHub</span></div><div class="project-actions"><span class="btn small disabled">Private Repository</span><span class="btn small disabled">Internship Project</span></div></div></article>
+        </div>
+        <div class="center-actions"><button class="btn secondary" id="viewMore">View more projects ↓</button></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section soft-bg">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Contact <span>Me</span></h2><p>Have an opportunity or want to discuss a project? Feel free to reach out.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="contact-item" href="mailto:tejaswinigujjeti2005@gmail.com"><span>✉</span><div><small>EMAIL</small><b>tejaswinigujjeti2005@gmail.com</b></div></a>
+            <a class="contact-item" href="tel:+917396229503"><span>☎</span><div><small>PHONE</small><b>+91 7396229503</b></div></a>
+            <a class="contact-item" data-link="linkedin" href="#" target="_blank" rel="noopener"><span>in</span><div><small>LINKEDIN</small><b>Connect professionally ↗</b></div></a>
+            <a class="contact-item" data-link="github" href="#" target="_blank" rel="noopener"><span>⌘</span><div><small>GITHUB</small><b>Explore my code ↗</b></div></a>
+            <a class="contact-item" data-link="leetcode" href="#" target="_blank" rel="noopener"><span>LC</span><div><small>LEETCODE</small><b>View coding profile ↗</b></div></a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required>
+            <label for="email">Your email</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+            <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <button class="btn primary" type="submit">Send Message ↗</button>
+            <p class="form-note">This form opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand" href="#home">GT<span>.</span></a><p>Designed & built by Gujjeti Tejaswini · 2026</p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
