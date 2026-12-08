@@ -994,3 +994,13 @@ footer {
     padding: 20px;
   }
 }
+
+.project-cover.campusconnect {
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #c7d2fe,
+    #ddd6fe
+  );
+  color: #3730a3;
+}
